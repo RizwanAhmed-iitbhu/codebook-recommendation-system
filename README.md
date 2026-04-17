@@ -78,8 +78,8 @@ It covers:
 ## Project Structure
 
   ├── massive_data.json              # Raw dataset
-  ├── cleaned_codebook_data.json     # Cleaned dataset
-  ├── Clean_data_formula.ipynb       # Data cleaning implementation
+  ├── data_error.json    			 # error dataset
+  ├── Clean_data_git.ipynb      	 # Data cleaning implementation
   ├── Github-output.ipynb            # Recommendation system implementation
   ├── README.md                      # Documentation
 
